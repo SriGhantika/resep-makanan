@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Base Theme -->
+    <style name="Base.Theme.ResepMakanan"
+        parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <item name="colorPrimary">@color/purple_primary</item>
+        <item name="colorPrimaryVariant">@color/purple_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+        <item name="android:windowBackground">@color/background</item>
+        <item name="android:statusBarColor">@color/purple_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+    <!-- Theme Utama App -->
+    <style name="Theme.ResepMakanan"
+        parent="Base.Theme.ResepMakanan" />
+
+    <!-- Theme Detail -->
+    <style name="Theme.ResepKu.Detail"
+        parent="Theme.MaterialComponents.Light.NoActionBar">
+
+        <item name="android:statusBarColor">@color/purple_primary</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+    <!-- Tab -->
+    <style name="TabTextStyle"
+        parent="TextAppearance.Design.Tab">
+
+        <item name="android:textSize">13sp</item>
+        <item name="android:textStyle">bold</item>
+
+    </style>
+
+</resources>

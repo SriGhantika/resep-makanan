@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- PRIMARY COLORS -->
+    <color name="purple_primary">#FF6B35</color>
+    <color name="purple_dark">#E85A2A</color>
+    <color name="accent_pink">#FFA726</color>
+
+    <!-- BACKGROUND -->
+    <color name="background">#FFF8F3</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- CARD -->
+    <color name="card_bg">#FFFFFF</color>
+    <color name="stats_bg">#F5EEE8</color>
+
+    <!-- TEXT -->
+    <color name="text_primary">#2D1B12</color>
+    <color name="text_secondary">#8B6F61</color>
+    <color name="text_hint">#BCAAA4</color>
+
+    <!-- DIVIDER -->
+    <color name="divider">#F1E4DC</color>
+
+    <!-- BOTTOM NAVIGATION -->
+    <color name="nav_selected">#FF6B35</color>
+    <color name="nav_unselected">#BCAAA4</color>
+
+    <!-- SEARCH -->
+    <color name="search_bg">#FFFFFF</color>
+    <color name="search_text">#222222</color>
+    <color name="search_hint">#9E9E9E</color>
+
+</resources>
